@@ -1,0 +1,10 @@
+{
+  "nama": "Contoh Indah Hotel",
+  "tagline": "Main sebentar, lalu menginap sungguhan.",
+  "nyata": true,
+  "alamat": "Jl. Contoh No. 1, Kota Contoh",
+  "web": "https://example.com/",
+  "wa": "",
+  "warna": { "emas": "#f5ab2e", "teduh": "#23645f" },
+  "voucher": { "2": "Welcome drink (contoh)", "3": "Diskon kamar 10% (contoh)", "5": "Late check-out (contoh)" }
+}
