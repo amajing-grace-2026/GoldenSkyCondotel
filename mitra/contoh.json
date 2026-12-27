@@ -4,7 +4,7 @@
   "nyata": true,
   "contoh": true,
   "alamat": "Contoh tampilan untuk pemilik hotel",
-  "web": "https://example.com/",
+  "web": "",
   "wa": "",
   "maps": "https://www.google.com/maps/search/?api=1&query=hotel",
   "tautan": [
@@ -12,5 +12,24 @@
     { "teks": "Menu restoran", "url": "https://example.com/", "ket": "Link apa saja bisa ditambah di sini" }
   ],
   "warna": { "emas": "#f5ab2e", "teduh": "#23645f" },
-  "voucher": { "2": "Welcome drink (contoh)", "3": "Diskon kamar 10% (contoh)", "5": "Late check-out (contoh)" }
+  "voucher": { "2": "Welcome drink (contoh)", "3": "Diskon kamar 10% (contoh)", "5": "Late check-out (contoh)" },
+  "pesan": {
+    "cekin": "14.00",
+    "cekout": "12.00",
+    "catatan": "Kamar dipastikan setelah hotel membalas.",
+    "bayar": ["kartu", "qris", "transfer", "tunai", "edc"],
+    "kamar": [
+      { "id": "studio", "nama": "Kamar Studio", "ket": "Kasur besar, kursi santai, AC, TV", "maks": 2, "harga": 380000, "foto": "./kamar/studio.jpg" },
+      { "id": "deluxe", "nama": "Kamar Deluxe", "ket": "Kasur besar, sofa, meja tamu", "maks": 3, "harga": 480000, "foto": "./kamar/deluxe.jpg" },
+      { "id": "suite", "nama": "Kamar Suite", "ket": "Ruang paling luas, sofa besar, bathtub", "maks": 4, "harga": 720000, "foto": "./kamar/suite.jpg" }
+    ]
+  },
+  "faq": [
+    { "t": "Apakah sarapan sudah termasuk?", "j": "" },
+    { "t": "Apakah kolam renang termasuk dalam harga kamar?", "j": "" },
+    { "t": "Jam berapa check-in dan check-out?", "j": "" },
+    { "t": "Apakah ada tempat parkir?", "j": "" },
+    { "t": "Bisakah menambah kasur untuk anak?", "j": "" },
+    { "t": "Bagaimana kalau saya batal menginap?", "j": "" }
+  ]
 }
