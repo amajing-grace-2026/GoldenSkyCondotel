@@ -6,7 +6,7 @@
   "alamat": "Contoh tampilan untuk pemilik hotel",
   "web": "",
   "wa": "",
-  "maps": "https://www.google.com/maps/search/?api=1&query=hotel",
+  "maps": "https://maps.app.goo.gl/KKTA3Qh2WbzY25yV7",
   "tautan": [
     { "teks": "Instagram", "url": "https://www.instagram.com/", "ket": "Foto kamar dan promo terbaru" },
     { "teks": "Menu restoran", "url": "https://example.com/", "ket": "Link apa saja bisa ditambah di sini" }
