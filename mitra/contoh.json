@@ -12,7 +12,7 @@
     { "teks": "Menu restoran", "url": "https://example.com/", "ket": "Link apa saja bisa ditambah di sini" }
   ],
   "warna": { "emas": "#f5ab2e", "teduh": "#23645f" },
-  "voucher": { "2": "Welcome drink (contoh)", "3": "Diskon kamar 10% (contoh)", "5": "Late check-out (contoh)" },
+  "voucher": { "2": "Welcome drink gratis (contoh)", "3": "Snack gratis (contoh)", "4": "Late check-out satu jam (contoh)", "5": "Kopi dan kue untuk berdua (contoh)", "6": "Kejutan kecil di kamar (contoh)" },
   "pesan": {
     "cekin": "14.00",
     "cekout": "12.00",
